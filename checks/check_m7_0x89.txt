@@ -1,0 +1,14 @@
+m 7 q 128 modulus 0x89 Payne exponents (1/6, 1/2, 5/6 mod q-1): (106, 64, 22)
+Payne f(0), f(1): 0 1
+H(f): points 130 line intersection sizes {2: 8385, 0: 8128}
+sigma (X,Y,Z)->(X,Z,Y) stabilizes H(f): True
+pi(H(f)) has 130 points; contains frame: True
+g read from pi(H(f)) equals closed form (t+1)f(t/(t+1))+t, g(1)=1: True
+pi(H(f)) == H(g): True
+H(g): line intersection sizes {2: 8385, 0: 8128}
+g satisfies Theorem 7 conditions: True
+g(t+1) = g(t)+1 for all t: True
+translation symmetries (beta, delta): [(1, 1)]
+|script-B_(g,q/2)| = 8066  claimed q(q-1) = 16256  sizes: [(64, 16256), (128, 128)]
+B_(g,b,0) = B_(g,b,b+1) for all b not in {0,1}: True
+control |script-B_(Payne,q/2)| = 16256

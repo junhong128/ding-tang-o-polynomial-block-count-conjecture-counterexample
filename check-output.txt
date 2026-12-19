@@ -1,0 +1,4 @@
+Passed Segre, invalid slope and excluded power controls.
+m    q    predicted    eligible labels    distinct blocks
+5   32          992                992                482
+7  128        16256              16256               8066
